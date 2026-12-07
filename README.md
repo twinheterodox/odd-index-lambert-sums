@@ -1,5 +1,7 @@
 # Linear independence of two odd-index Lambert sums
 
+The maintained edition is in [lambert-series-and-recurrences/odd-index-lambert-sums](https://github.com/twinheterodox/lambert-series-and-recurrences/tree/main/odd-index-lambert-sums). [Read the paper](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/main/odd-index-lambert-sums/output/pdf/odd-index-lambert-sums.pdf) or open the collection for its source and verification files.
+
 **twinheterodox**<br>
 Prepared with Codex
 
